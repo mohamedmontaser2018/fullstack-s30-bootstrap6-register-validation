@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account</title>
+  <!-- Bootstrap 6 (alpha) from jsDelivr – new syntax: md:col-6, fg-*, theme-*, btn-solid -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header-register mt-5">
+    <div class="container">
+      <div class="row">
+        <div class="md:col-6 text-center">
+          <img src="img/register.svg" class="w-75" alt="register">
+        </div>
+        <div class="md:col-6">
+          <h2 class="fg-black">Create Account</h2>
+          <h4 class="fg-secondary mt-4 mb-7">Go ahead and sign up, let everyone<br>know how awesome you are!</h4>
+          <!-- the message box: hidden until validation writes into it -->
+          <h5 id="result" class="alert theme-danger text-center d-none"></h5>
+          <!-- return false from the function → the form is NOT sent -->
+          <form onsubmit="return validateValue()" action="success.html" method="get">
+            <input id="user" type="text" placeholder="User Name" name="user" class="fg-black form-control mb-7 bg-white p-4 rounded-2">
+            <input id="email" type="text" placeholder="Email" name="email" class="fg-black form-control mb-7 bg-white p-4 rounded-2">
+            <input id="pass" type="password" placeholder="Password" name="pass" class="fg-black form-control mb-7 bg-white p-4 rounded-2">
+            <input id="confirm" type="password" placeholder="Confirm Password" name="confirm" class="fg-black form-control mb-7 bg-white p-4 rounded-2">
+            <input type="submit" value="Create New Account" class="btn-solid theme-primary d-block w-100">
+          </form>
+        </div>
+      </div>
+    </div>
+  </header>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
